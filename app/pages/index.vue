@@ -41,7 +41,7 @@ const current = [
         <div class="mt-10 md:mt-14">
           <IndexMarker index="00" label="Welcome" />
           <p class="mt-6 text-[15px] text-muted">
-            Welcome. Thanks for stopping by, this is the personal index of
+            Welcome. This is the personal site of
           </p>
           <h1
             id="intro-title"
@@ -54,8 +54,7 @@ const current = [
           </p>
           <p class="mt-8 max-w-lg text-[15px] leading-relaxed">
             I'm a BSIT student who builds full-stack web apps and tinkers with
-            local AI and small language models. This site is a short record of
-            who I am and what I work on.
+            local AI and small language models.
           </p>
           <div class="mt-8 flex flex-wrap items-center gap-2">
             <NuxtLink
@@ -89,9 +88,6 @@ const current = [
     </section>
 
     <DocSection id="contents" index="01" label="Contents" title="What's on the profile">
-      <template #lede>
-        Four short sections on the profile page.
-      </template>
       <ol class="border-t border-line">
         <li v-for="item in contents" :key="item.index">
           <NuxtLink

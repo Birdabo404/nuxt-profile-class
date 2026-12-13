@@ -4,6 +4,12 @@ useSeoMeta({
   description: 'Personal profile of Clyde Heinrich (sui): education, skills, interests and hobbies.',
 })
 
+const summary = [
+  ['Subject', 'Clyde Heinrich'],
+  ['Program', 'BSIT'],
+  ['Location', 'Philippines'],
+]
+
 const skills = [
   { name: 'Full-Stack Web Development', note: 'Building web apps end to end, from interface to database.' },
   { name: 'Local AI & SLMs', note: 'Running and testing small language models on my own machine.' },
@@ -37,28 +43,16 @@ const pad = (n: number) => String(n + 1).padStart(2, '0')
         </p>
       </div>
       <dl class="self-end border-t border-line md:col-span-5">
-        <div class="flex justify-between gap-4 border-b border-line py-2.5">
+        <div
+          v-for="[term, value] in summary"
+          :key="term"
+          class="flex justify-between gap-4 border-b border-line py-2.5"
+        >
           <dt class="label text-muted">
-            Subject
+            {{ term }}
           </dt>
           <dd class="text-right text-sm">
-            Clyde Heinrich
-          </dd>
-        </div>
-        <div class="flex justify-between gap-4 border-b border-line py-2.5">
-          <dt class="label text-muted">
-            Program
-          </dt>
-          <dd class="text-right text-sm">
-            BSIT
-          </dd>
-        </div>
-        <div class="flex justify-between gap-4 border-b border-line py-2.5">
-          <dt class="label text-muted">
-            Sections
-          </dt>
-          <dd class="text-right font-mono text-sm">
-            01–04
+            {{ value }}
           </dd>
         </div>
       </dl>
@@ -109,10 +103,10 @@ const pad = (n: number) => String(n + 1).padStart(2, '0')
           </h3>
         </div>
         <dl class="px-5 pb-2">
-          <InfoRow label="College" class="last:border-b-0">
+          <InfoRow label="College">
             College of Computing and Information Sciences (CCIS)
           </InfoRow>
-          <InfoRow label="University" class="last:border-b-0">
+          <InfoRow label="University">
             Caraga State University
           </InfoRow>
           <InfoRow label="Country" class="last:border-b-0">
@@ -124,7 +118,7 @@ const pad = (n: number) => String(n + 1).padStart(2, '0')
 
     <DocSection id="skills" index="03" label="Skills" title="Skills and interests">
       <template #lede>
-        What I work with, and what keeps pulling me back.
+        What I work with and what I'm into.
       </template>
       <ol class="border-t border-line">
         <li
