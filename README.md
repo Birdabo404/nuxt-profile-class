@@ -1,7 +1,5 @@
 # nuxt-profile-class
 
-A two-page personal profile site for Clyde Heinrich (sui), BSIT student at the College of Computing and Information Sciences, Caraga State University.
-
 Built with Nuxt 4, Tailwind CSS v4, and TypeScript.
 
 ## Pages
