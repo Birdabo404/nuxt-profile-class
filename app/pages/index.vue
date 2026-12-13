@@ -13,7 +13,7 @@ const header = [
 ].join('\n')
 
 const contents = [
-  { index: '01', title: 'Personal information', note: 'Name, location and where to find me online.', to: '/profile#personal' },
+  { index: '01', title: 'Personal information', note: 'Name, location and GitHub.', to: '/profile#personal' },
   { index: '02', title: 'Educational background', note: 'BS Information Technology at Caraga State University.', to: '/profile#education' },
   { index: '03', title: 'Skills and interests', note: 'Web development, local AI, design and Linux.', to: '/profile#skills' },
   { index: '04', title: 'Hobbies', note: 'What I do when I am not studying.', to: '/profile#hobbies' },

@@ -66,7 +66,7 @@ const pad = (n: number) => String(n + 1).padStart(2, '0')
 
     <DocSection id="personal" index="01" label="Personal" title="Personal information">
       <template #lede>
-        The basics, and where to find me online.
+        The basics, plus where to find my code.
       </template>
       <dl class="border-t border-line">
         <InfoRow label="Full name">
@@ -88,14 +88,6 @@ const pad = (n: number) => String(n + 1).padStart(2, '0')
             rel="noopener"
             class="underline decoration-line underline-offset-4 transition-colors hover:text-pine hover:decoration-pine"
           >Birdabo404 <span aria-hidden="true">↗</span></a>
-        </InfoRow>
-        <InfoRow label="X">
-          <a
-            href="https://x.com/birdabo"
-            target="_blank"
-            rel="noopener"
-            class="underline decoration-line underline-offset-4 transition-colors hover:text-pine hover:decoration-pine"
-          >@birdabo <span aria-hidden="true">↗</span></a>
         </InfoRow>
       </dl>
     </DocSection>
