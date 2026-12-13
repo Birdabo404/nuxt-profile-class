@@ -1,7 +1,7 @@
 <script setup lang="ts">
 useHead({ title: 'Profile' })
 useSeoMeta({
-  description: 'Personal profile of Clyde Heinrich M. Lontoc (sui): education, skills, interests and hobbies.',
+  description: 'Personal profile of Clyde Heinrich (sui): education, skills, interests and hobbies.',
 })
 
 const skills = [
@@ -42,7 +42,7 @@ const pad = (n: number) => String(n + 1).padStart(2, '0')
             Subject
           </dt>
           <dd class="text-right text-sm">
-            Clyde Heinrich M. Lontoc
+            Clyde Heinrich
           </dd>
         </div>
         <div class="flex justify-between gap-4 border-b border-line py-2.5">
@@ -70,7 +70,7 @@ const pad = (n: number) => String(n + 1).padStart(2, '0')
       </template>
       <dl class="border-t border-line">
         <InfoRow label="Full name">
-          Clyde Heinrich M. Lontoc
+          Clyde Heinrich
         </InfoRow>
         <InfoRow label="Goes by">
           sui
