@@ -14,7 +14,7 @@ const rule = '+----'.repeat(48)
       </p>
       <div class="mt-6 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
         <p class="label text-muted">
-          © {{ year }} Clyde Heinrich M. Lontoc
+          © {{ year }} Clyde Heinrich
         </p>
         <p class="label text-muted">
           Nuxt 4 · Tailwind CSS · Inter &amp; JetBrains Mono

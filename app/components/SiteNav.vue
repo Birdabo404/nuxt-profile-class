@@ -15,7 +15,7 @@ const links = [
         <span
           aria-hidden="true"
           class="grid size-6 place-items-center bg-ink font-mono text-[10px] font-medium text-paper"
-        >CL</span>
+        >CH</span>
         <span class="text-sm font-medium tracking-tight">sui</span>
         <span class="label hidden text-muted md:inline">/ personal index</span>
       </NuxtLink>

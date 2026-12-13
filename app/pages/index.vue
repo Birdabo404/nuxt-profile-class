@@ -1,12 +1,12 @@
 <script setup lang="ts">
 useHead({ title: 'Index' })
 useSeoMeta({
-  description: 'Clyde Heinrich M. Lontoc (sui), BSIT student who builds full-stack web apps and tinkers with local AI and small language models.',
+  description: 'Clyde Heinrich (sui), BSIT student who builds full-stack web apps and tinkers with local AI and small language models.',
 })
 
 const header = [
   '+------------------------------------+',
-  '| DOC   CL-001 / PERSONAL INDEX      |',
+  '| DOC   CH-001 / PERSONAL INDEX      |',
   '| FILE  sui.profile                  |',
   '| LOC   PHILIPPINES                  |',
   '+------------------------------------+',
@@ -47,7 +47,7 @@ const current = [
             id="intro-title"
             class="mt-2 text-4xl leading-[1.05] font-medium tracking-[-0.025em] text-balance sm:text-5xl"
           >
-            Clyde Heinrich M. Lontoc
+            Clyde Heinrich
           </h1>
           <p class="mt-3 font-mono text-sm text-muted">
             also known as <span class="text-pine">sui</span>
@@ -79,7 +79,7 @@ const current = [
       <div class="md:col-span-5 md:pt-1">
         <DitherAvatar
           src="/avatar.svg"
-          alt="Monogram avatar with the initials CL"
+          alt="Monogram avatar with the initials CH"
           class="mx-auto max-w-sm md:max-w-none"
         >
           <span>Fig. 01 · Monogram</span>

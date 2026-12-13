@@ -8,6 +8,6 @@
   <rect width="480" height="480" fill="url(#tone)"/>
   <circle cx="240" cy="240" r="176" fill="none" stroke="#161816" stroke-opacity="0.18" stroke-width="2"/>
   <path d="M238 176 A 88 88 0 1 0 238 304" fill="none" stroke="#161816" stroke-width="34"/>
-  <path d="M276 152 V 314 H 352" fill="none" stroke="#161816" stroke-width="34"/>
-  <rect x="368" y="297" width="34" height="34" fill="#1B4D3E"/>
+  <path d="M278 135 V 345 M346 135 V 345 M278 240 H 346" fill="none" stroke="#161816" stroke-width="34"/>
+  <rect x="377" y="311" width="34" height="34" fill="#1B4D3E"/>
 </svg>
