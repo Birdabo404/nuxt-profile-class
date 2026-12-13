@@ -1,8 +1,7 @@
 <script setup lang="ts">
-const props = withDefaults(
-  defineProps<{ src: string, alt: string, resolution?: number }>(),
-  { resolution: 150 },
-)
+const props = defineProps<{ src: string, alt: string }>()
+
+const RESOLUTION = 150
 
 const BAYER_8 = [
   0, 32, 8, 40, 2, 34, 10, 42,
@@ -19,7 +18,8 @@ const PAPER = [244, 245, 242] as const
 
 const canvas = ref<HTMLCanvasElement | null>(null)
 
-function dither(ctx: CanvasRenderingContext2D, img: HTMLImageElement, n: number) {
+function dither(ctx: CanvasRenderingContext2D, img: HTMLImageElement) {
+  const n = RESOLUTION
   ctx.drawImage(img, 0, 0, n, n)
   const frame = ctx.getImageData(0, 0, n, n)
   const px = frame.data
@@ -42,9 +42,9 @@ onMounted(() => {
   const el = canvas.value
   const ctx = el?.getContext('2d', { willReadFrequently: true })
   if (!el || !ctx) return
-  el.width = el.height = props.resolution
+  el.width = el.height = RESOLUTION
   const img = new Image()
-  img.onload = () => dither(ctx, img, props.resolution)
+  img.onload = () => dither(ctx, img)
   img.src = props.src
 })
 </script>
@@ -65,10 +65,7 @@ onMounted(() => {
         class="absolute inset-0 size-full [image-rendering:pixelated] transition-opacity duration-500 ease-out group-hover:opacity-0 motion-reduce:transition-none"
       />
     </div>
-    <figcaption
-      v-if="$slots.default"
-      class="label mt-3 flex items-center justify-between gap-4 text-muted"
-    >
+    <figcaption class="label mt-3 flex items-center justify-between gap-4 text-muted">
       <slot />
     </figcaption>
   </figure>

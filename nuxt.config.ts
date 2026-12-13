@@ -11,7 +11,7 @@ export default defineNuxtConfig({
   fonts: {
     defaults: { styles: ['normal'], subsets: ['latin'] },
     families: [
-      { name: 'Inter', provider: 'google', weights: [400, 500, 600] },
+      { name: 'Inter', provider: 'google', weights: [400, 500] },
       { name: 'JetBrains Mono', provider: 'google', weights: [400, 500] },
     ],
   },
@@ -19,10 +19,7 @@ export default defineNuxtConfig({
     head: {
       htmlAttrs: { lang: 'en' },
       titleTemplate: '%s · Clyde Heinrich',
-      meta: [
-        { name: 'viewport', content: 'width=device-width, initial-scale=1' },
-        { name: 'theme-color', content: '#F4F5F2' },
-      ],
+      meta: [{ name: 'theme-color', content: '#F4F5F2' }],
       link: [{ rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
     },
   },
