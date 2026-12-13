@@ -1,0 +1,1 @@
+# nuxt-profile-class
