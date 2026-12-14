@@ -20,7 +20,6 @@ export default defineNuxtConfig({
       htmlAttrs: { lang: 'en' },
       titleTemplate: '%s · Clyde Heinrich',
       meta: [{ name: 'theme-color', content: '#F4F5F2' }],
-      link: [{ rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
     },
   },
 })

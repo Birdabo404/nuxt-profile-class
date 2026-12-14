@@ -4,6 +4,8 @@ useSeoMeta({
   description: 'Clyde Heinrich (sui), BSIT student who builds full-stack web apps and tinkers with local AI and small language models.',
 })
 
+const avatar = `${useRuntimeConfig().app.baseURL}avatar.svg`
+
 const header = [
   '+------------------------------------+',
   '| DOC   CH-001 / PERSONAL INDEX      |',
@@ -77,7 +79,7 @@ const current = [
 
       <div class="md:col-span-5 md:pt-1">
         <DitherAvatar
-          src="/avatar.svg"
+          :src="avatar"
           alt="Monogram avatar with the initials CH"
           class="mx-auto max-w-sm md:max-w-none"
         >
